@@ -348,6 +348,10 @@ margin-right: -8px;     /* stregernes højre kant flugter med resten */}
   text-decoration: none;
   color: #80DED9;}
 
+.card .card__knap:hover{
+  text-decoration: underline ;
+}
+
 @media (max-width: 900px) {
   .card__container { grid-template-columns: repeat(2, 1fr); 
   /*giver tre kort pr. række, altså to pæne rækker. Det bliver til to kolonner på tablet og én på mobil*/}}
