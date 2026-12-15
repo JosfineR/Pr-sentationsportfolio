@@ -10,8 +10,10 @@
 <body> 
       <header>
         <nav class="navbar">
-           <h1><a id="logo" href="forside.html">Josdesign</a></h1>
-           
+            <a id="logo" href="forside.html">
+            <img src="images/josdesign-logo-gennemsigtig.png" alt="Josdesign, til forsiden" height="44">
+           </a>
+
            <input type="checkbox" id="menu-streger" class="menu-streger" aria-label="Åbn og luk menu">     
             <label for="menu-streger" class="menu-knap">
              <span></span>
@@ -38,99 +40,83 @@
             </ul>
         </nav>
     </header>
-<section class="kontakt-boks">
-  <div>
 
-  </div>
-</section>
 
 <main class="om-mig">
 
-  <!-- 1. Mig som studerende -->
   <section class="om-blok">
     <div class="om-tekst">
       <h1>Hej, jeg er Josefine</h1>
       <h2>Mig som multimediedesigner</h2>
-      <p>Hvad du læser, hvorfor du valgte det, og hvad du helst vil arbejde med.</p>
-      <p>En sætning om dine styrker, fx at du er god til at lytte, tage ansvar og holde roen under pres.</p>
+      <p>Jeg læser Multimediedesign på UCL i Odense, fordi jeg gerne vil arbejde både kreativt og teknisk. På første semester har jeg prøvet alt fra animation, 3D-print og laserskæring til prototyper, brugertest og at kode min egen hjemmeside.</p>
+      <p>Det, jeg bedst kan lide, er at komme fra en idé til noget, man kan røre ved eller klikke på. Jeg arbejder bedst, når jeg tester tidligt og tør rette det, der ikke virker.</p>
     </div>
 
     <figure class="polaroid polaroid--stor">
-      <img src="images/portraet.webp" alt="Portræt af Josefine Rasmussen" width="600" height="750">
-      <figcaption>Josefine</figcaption>
+      <img src="images/portraet.webp" alt="Portræt af mig Josefine Rasmussen" width="600" height="750">
+    
     </figure>
   </section>
 
-  <!-- 2. Collage -->
-  <section class="collage" aria-label="Billeder fra mit liv">
-    <figure class="polaroid">
-      <img src="images/privat-1.webp" alt="Beskrivelse" width="500" height="500" loading="lazy">
-      <figcaption>Secondhand-fund</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <img src="images/privat-2.webp" alt="Beskrivelse" width="500" height="500" loading="lazy">
-      <figcaption>Min stil</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <img src="images/privat-3.webp" alt="Beskrivelse" width="500" height="500" loading="lazy">
-      <figcaption>Noget jeg har lavet</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <img src="images/privat-4.webp" alt="Beskrivelse" width="500" height="500" loading="lazy">
-      <figcaption>Hjemme</figcaption>
-    </figure>
-  </section>
-
-  <!-- 3. Mig som privat person -->
   <section class="om-blok om-blok--omvendt">
     <div class="om-tekst">
       <h2>Mig som privat person</h2>
-      <p>Hvad jeg bruger tiden på</p>
-      <p>Noget, der giver siden personlighed og viser, hvem man arbejder sammen med.</p>
+      <p>Før studiet har jeg arbejdet i både butik og support, hvor jeg lærte at lytte, tage ansvar og holde roen, også når en samtale bliver svær. I gymnasiet var jeg instruktør på skolens musical, som jeg skrev sammen med andre og havde hovedansvaret for.</p>
+      <p>Privat er jeg glad for secondhand. Jeg synes, det er der, man finder de bedste ting, de fleste af møblerne derhjemme er brugte, og jeg kan godt lide at style. Det er noget, jeg nu også kan bruge i mit designarbejde.</p>
     </div>
 
     <figure class="polaroid polaroid--stor">
-      <img src="images/privat-5.webp" alt="Beskrivelse" width="600" height="750" loading="lazy">
+      <img src="images/privat.webp" alt="Beskriv, hvad billedet viser" width="600" height="750" loading="lazy">
       <figcaption>Billedtekst</figcaption>
     </figure>
   </section>
 
-  <!-- 4. Værktøjer -->
+  
   <section class="om-vaerktoejer">
-    <h2>Det kan jeg arbejde i</h2>
-    <div class="noter">
-      <div class="note">
-        <h3>Design</h3>
-        <ul>
-          <li>Figma</li>
-          <li>Photoshop</li>
-          <li>Illustrator</li>
-          <li>InDesign</li>
-        </ul>
-      </div>
-      <div class="note">
-        <h3>Web</h3>
-        <ul>
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>WordPress</li>
-        </ul>
-      </div>
-      <div class="note">
-        <h3>Video og 3D</h3>
-        <ul>
-          <li>After Effects</li>
-          <li>Premiere Pro</li>
-          <li>3D-print</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. CV (valgfrit) -->
-  <section class="om-cv">
-    <h2>Vil du læse mere?</h2>
-    <a class="hero-knap" href="files/CV_JosefineRasmussen.pdf" download>Download mit CV (PDF)</a>
+    <h2>Mine værktøjer</h2>
+    <ul class="vaerktoejer">
+      <li class="vaerktoj">
+        <span class="vaerktoj-navn">Photoshop</span>
+        <img class="vaerktoj-ikon" src="images/icons/photoshop.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+      <li class="vaerktoj">
+        <span class="vaerktoj-navn">Illustrator</span>
+        <img class="vaerktoj-ikon" src="images/icons/illustrator.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+      <li class="vaerktoj">
+        <span class="vaerktoj-navn">After Effects</span>
+        <img class="vaerktoj-ikon" src="images/icons/after-effects.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+      <li class="vaerktoj">
+        <span class="vaerktoj-navn">Premiere Pro</span>
+        <img class="vaerktoj-ikon" src="images/icons/premiere-pro.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+      <li class="vaerktoj">
+        <span class="vaerktoj-navn">InDesign</span>
+        <img class="vaerktoj-ikon" src="images/icons/indesign.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+       <li class="vaerktoj">
+        <span class="vaerktoj-navn">Lightroom</span>
+        <img class="vaerktoj-ikon" src="images/icons/premiere-pro.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+      <li class="vaerktoj">
+        <span class="vaerktoj-navn">Visual studios</span>
+        <img class="vaerktoj-ikon" src="images/icons/premiere-pro.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+      <li class="vaerktoj">
+        <span class="vaerktoj-navn">Figma</span>
+        <img class="vaerktoj-ikon" src="images/icons/figma.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+      <li class="vaerktoj">
+        <span class="vaerktoj-navn">Thinkercad</span>
+        <img class="vaerktoj-ikon" src="images/icons/premiere-pro.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+       <li class="vaerktoj">
+        <span class="vaerktoj-navn">Canva</span>
+        <img class="vaerktoj-ikon" src="images/icons/premiere-pro.svg" alt="" width="64" height="64" loading="lazy">
+      </li>
+      
+    </ul>
   </section>
 
 </main>
