@@ -844,12 +844,4 @@ display: flex;
 
 @media (max-width: 600px) {
   .vaerktoejer {
-    grid-template-columns: repeat(3, minmax(0, 5.5rem));   /* 3 pr. række på mobil */
-    gap: 1.25rem 0.75rem;
-  }
-
-  .vaerktoj-navn {
-    font-size: 0.85rem;
-    white-space: normal;                      /* lange navne må brydes på smalle skærme */
-  }
-}
+    grid-template-columns: repeat(3, minmax(0, 5.5rem));   /* 3 pr. ræk
