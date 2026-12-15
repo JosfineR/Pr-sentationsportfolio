@@ -8,9 +8,7 @@
   --button-color: #801843;
   --button-color2: #FFB3D1;
   --font-family: 'Roboto', sans-serif;
-  --side: clamp(1.25rem, 5vw, 3rem);   /* 20px på mobil, op til 48px på computer */
-  /* ... andre farver... */
-}
+  --side: clamp(1.25rem, 5vw, 3rem);   /* 20px på mobil, op til 48px på computer */}
 
 
 * {
@@ -21,9 +19,7 @@
 body{
   font-family: var(--font-family);
   color: var(--second-text-color);
-  background-color: var(--second-text-color);
-
-}
+  background-color: var(--second-text-color);}
 
 a{
   color: inherit;}
@@ -283,8 +279,8 @@ margin-right: -8px;     /* stregernes højre kant flugter med resten */}
   .scroll-ned__pil { animation: none; }
   html { scroll-behavior: auto; }}
 
+  
 /*projekter card*/
-
 .projekt__oversigt {
   display: flex;
   flex-wrap: wrap;
@@ -844,4 +840,12 @@ display: flex;
 
 @media (max-width: 600px) {
   .vaerktoejer {
-    grid-template-columns: repeat(3, minmax(0, 5.5rem));   /* 3 pr. ræk
+    grid-template-columns: repeat(3, minmax(0, 5.5rem));   /* 3 pr. række på mobil */
+    gap: 1.25rem 0.75rem;
+  }
+
+  .vaerktoj-navn {
+    font-size: 0.85rem;
+    white-space: normal;                      /* lange navne må brydes på smalle skærme */
+  }
+}
