@@ -210,12 +210,12 @@ margin-right: -8px;     /* stregernes højre kant flugter med resten */}
   font-size:1.3rem;}
 
 .hero-billede {  
+  width: auto;          
+  height: auto;
   max-width: 33%;
   max-height: 90vh;
-  height: auto;
-  display: block;              /* fjerner lille mellemrum under billedet */
- .scale {object-fit: scale-down}
- justify-content: left;}
+  display: block;
+  object-fit: contain}
 
 .hero-knap {
   background-color: var(--button-color2);
